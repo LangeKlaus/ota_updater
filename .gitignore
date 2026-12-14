@@ -1,0 +1,15 @@
+# Build-Ausgaben
+build/
+.pio/
+*.bin
+*.elf
+*.map
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Lokale Zugangsdaten (falls getrennt abgelegt)
+config.local.h
+secrets.h
