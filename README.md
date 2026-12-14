@@ -108,3 +108,7 @@ Das ist nur für das erste Flashen nötig. Danach laufen Updates über die Webob
 | Nach dem Flashen startet die Firmware nicht | Brücke IO0–GND ist noch gesetzt. |
 | Weboberfläche nicht erreichbar | IP im Serial Monitor prüfen. Bei fehlgeschlagener WLAN-Verbindung öffnet sich der Access Point `AP_SSID` unter `http://192.168.4.1`. |
 | Fehler „BOARD_NAME was not declared“ | Alte `config.h` ohne `BOARD_NAME`. Aktuelle `config.h` verwenden. Der Sketch enthält inzwischen einen Fallback. |
+
+## Lizenz
+
+MIT-Lizenz, siehe [LICENSE](LICENSE).
